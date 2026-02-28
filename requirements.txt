@@ -1,0 +1,4 @@
+# Bibliotecas Necessárias para o Script de Backup
+
+# Suporte para variáveis de ambiente via arquivo .env
+python-dotenv
