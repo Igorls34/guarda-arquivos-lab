@@ -41,7 +41,7 @@ Certifique-se de ter o Python 3 instalado em sua máquina.
 ### 2. Preparando o Ambiente
 Clone o repositório e instale as dependências:
 ```bash
-git clone https://github.com/seu-usuario/guarda-arquivos-lab.git
+git clone https://github.com/Igorls34/guarda-arquivos-lab.git
 cd guarda-arquivos-lab
 pip install -r requirements.txt
 ```
